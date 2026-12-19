@@ -189,14 +189,14 @@
   {
     "line_id": "OTH1",
     "stations": [
-      {"sta_id": "OTH1","sta_name": "高崎"},
-      {"sta_id": "OTH2","sta_name": "高崎問屋町"},
-      {"sta_id": "OTH3","sta_name": "井野"},
-      {"sta_id": "OTH4","sta_name": "新前橋"},
-      {"sta_id": "OTH5","sta_name": "渋川"},
-      {"sta_id": "OTH6","sta_name": "中之条"},
-      {"sta_id": "OtH7","sta_name": "川原湯温泉"},
-      {"sta_id": "OTH8","sta_name": "長野原草津口"}
+      {"sta_id": "OTH01","sta_name": "高崎"},
+      {"sta_id": "OTH02","sta_name": "高崎問屋町"},
+      {"sta_id": "OTH03","sta_name": "井野"},
+      {"sta_id": "OTH04","sta_name": "新前橋"},
+      {"sta_id": "OTH05","sta_name": "渋川"},
+      {"sta_id": "OTH06","sta_name": "中之条"},
+      {"sta_id": "OTH07","sta_name": "川原湯温泉"},
+      {"sta_id": "OTH08","sta_name": "長野原草津口"}
     ]
   },
   {
