@@ -22,12 +22,22 @@
       {"sta_id": "JT18","sta_name": "根府川"},
       {"sta_id": "JT19","sta_name": "真鶴"},
       {"sta_id": "JT20","sta_name": "湯河原"},
-      {"sta_id": "JT21","sta_name": "熱海"}
+      {"sta_id": "JT21","sta_name": "熱海"},
+      {"sta_id": "JT22","sta_name": "来宮"},
+      {"sta_id": "JT23","sta_name": "伊豆多賀"},
+      {"sta_id": "JT24","sta_name": "網代"},
+      {"sta_id": "JT25","sta_name": "宇佐美"},
+      {"sta_id": "JT26","sta_name": "伊東"}
     ]
   },
   {
     "line_id": "JT2",
     "stations": [
+      {"sta_id": "JT26","sta_name": "伊東"},
+      {"sta_id": "JT25","sta_name": "宇佐美"},
+      {"sta_id": "JT24","sta_name": "網代"},
+      {"sta_id": "JT23","sta_name": "伊豆多賀"},
+      {"sta_id": "JT22","sta_name": "来宮"},
       {"sta_id": "JT21","sta_name": "熱海"},
       {"sta_id": "JT20","sta_name": "湯河原"},
       {"sta_id": "JT19","sta_name": "真鶴"},
@@ -174,6 +184,19 @@
       {"sta_id": "JU66","sta_name": "新町"},
       {"sta_id": "JU67","sta_name": "倉賀野"},
       {"sta_id": "JU68","sta_name": "高崎"}
+    ]
+  },
+  {
+    "line_id": "OTH1",
+    "stations": [
+      {"sta_id": "OTH1","sta_name": "高崎"},
+      {"sta_id": "OTH2","sta_name": "高崎問屋町"},
+      {"sta_id": "OTH3","sta_name": "井野"},
+      {"sta_id": "OTH4","sta_name": "新前橋"},
+      {"sta_id": "OTH5","sta_name": "渋川"},
+      {"sta_id": "OTH6","sta_name": "中之条"},
+      {"sta_id": "OtH7","sta_name": "川原湯温泉"},
+      {"sta_id": "OTH8","sta_name": "長野原草津口"}
     ]
   },
   {

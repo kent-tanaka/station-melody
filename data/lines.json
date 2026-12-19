@@ -1,11 +1,11 @@
 [
   {
     "line_id": "JT1", 
-    "line_name": "東海道線（下り）"
+    "line_name": "東海道線・伊東線（下り）"
   },
   {
     "line_id": "JT2", 
-    "line_name": "東海道線（上り）"
+    "line_name": "東海道線・伊東線（上り）"
   },
   {
     "line_id": "JO", 
@@ -22,6 +22,10 @@
   {
     "line_id": "JUT", 
     "line_name": "高崎線"
+  },
+  {
+    "line_id": "OTH1", 
+    "line_name": "吾妻線"
   },
   {
     "line_id": "JU", 
